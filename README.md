@@ -3,6 +3,10 @@
 A simple and responsive Todo List app built with React.  
 Users can add tasks, mark them as completed, and delete them.
 
+## UI
+
+![Todo App Screenshot](./public/Screenshot%202026-05-16%20at%2012.38.55.png)
+
 ## Features
 
 - Add new tasks
@@ -26,3 +30,4 @@ src/
   index.css
   TodoList.jsx
   TodoList.css
+```
